@@ -1,7 +1,7 @@
 # shopd, the API the scaling experiments run as one or several replicas.
 # Multi-stage: a full Go toolchain builds a static binary; the final image
 # is scratch (no shell, no package manager), running as an unprivileged user.
-FROM golang:1.27.4-bookworm AS build
+FROM golang:1.27.5-bookworm AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download

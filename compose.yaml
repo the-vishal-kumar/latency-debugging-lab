@@ -26,7 +26,7 @@ services:
   # Runs as root so it can write the named cache volumes; it writes nothing
   # into the bind-mounted source tree (run.sh builds into the gobin volume).
   go:
-    image: golang:1.27.4-bookworm
+    image: golang:1.27.5-bookworm
     profiles: ["tools"]
     working_dir: /src
     volumes: [".:/src", "gocache:/root/.cache/go-build", "gomod:/go/pkg/mod", "gobin:/go/bin"]
