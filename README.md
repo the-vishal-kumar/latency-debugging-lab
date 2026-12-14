@@ -65,3 +65,7 @@ compose.yaml       PostgreSQL 17, Jaeger 2, a Go container; profile "scaling" ad
 ## Licence
 
 MIT
+
+## About
+
+Created and maintained by [Vishal Kumar](https://thevishalkumar.com). I write about engineering at [funGyaan](https://fungyaan.com).
