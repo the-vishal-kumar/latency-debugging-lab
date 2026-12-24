@@ -67,7 +67,7 @@ services:
     command: ["redis-server", "--save", "", "--appendonly", "no"]
 
   pgbouncer:
-    image: edoburu/pgbouncer:v1.26.1-p0
+    image: edoburu/pgbouncer:v1.26.2-p0
     profiles: ["scaling"]
     volumes:
       - ./scaling/pgbouncer.ini:/etc/pgbouncer/pgbouncer.ini:ro
